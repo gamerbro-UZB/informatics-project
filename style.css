@@ -1,0 +1,286 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    animation: fadeIn 1s ease-in-out;
+    background-image: linear-gradient(to bottom left, #8c00ff, #005461);
+}
+header {
+    background-color: #1a252f;
+    color: white;
+    padding: 1.5rem 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+nav ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+nav ul li a:hover {
+    background-color: #3498db;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(52, 152, 219, 0.4);
+}
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    flex: 1;
+}
+.galereya, .kartab {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.galereya-n, .karta {
+    background-image: linear-gradient( to bottom right,rgb(0, 179, 255),rgb(172, 255, 215));
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    width: calc(33.333% - 20px);
+    box-sizing: border-box;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    opacity: 0;
+    animation: slideUp 0.8s ease-out forwards;
+}
+.galereya-n:hover, .karta:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(82, 0, 0, 0.5);
+}
+.galereya-n img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    transition: transform 0.5s;
+}
+.galereya-n:hover img {
+    transform: scale(1.08);
+}
+.karta{
+    background-image: linear-gradient( to bottom right,rgb(0, 179, 255),rgb(172, 255, 215));
+}
+.karta h3 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    animation: fadeIn 1.2s ease-in-out;
+}
+th, td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+th {
+    background-color: #2c3e50;
+    color: white;
+}
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+tr:hover {
+    background-color: #f1f2f6;
+}
+.faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+}        
+.faq-n {
+    background-image: linear-gradient(rgb(255, 167, 233),rgba(249, 249, 174, 0.892));
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+    border-left: 5px solid transparent;
+    transition: all 0.3s ease;
+    opacity: 0;
+    animation: slideUp 0.6s ease-out forwards;
+}
+.faq-n:hover {
+    transform: translateX(10px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-left: 5px solid #be6262;
+    cursor: pointer;
+}
+.faq-n h3 {
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+.faq-n p {
+    margin: 0;
+    color: #555;
+    line-height: 1.6;
+}
+form {
+    max-width: 650px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+fieldset {
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #f9fbff;
+}
+legend {
+    background-color: #3498db;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #2c3e50;
+    font-weight: bold;
+    cursor: pointer;
+}
+input[type="text"], 
+input[type="email"], 
+input[type="tel"], 
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+input[type="text"]:focus, 
+input[type="email"]:focus, 
+input[type="tel"]:focus, 
+textarea:focus {
+    border: 2px solid #3498db;
+    background-color: #f0f8ff;
+    outline: none;
+}
+.tanlash, .hy {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+.tanlash label, .hy label {
+    display: inline-flex;
+    align-items: center;
+    font-weight: normal;
+    margin-bottom: 0;
+}
+.tanlash input, .hy input {
+    margin-right: 5px;
+    cursor: pointer;
+}
+input[type="submit"] {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    border-bottom: 4px solid #1e8449;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    width: 100%;
+    transition: background-color 0.2s, transform 0.1s;
+}
+input[type="submit"]:hover {
+    background-color: #2ecc71;
+    border-bottom: 4px solid #27ae60;
+}
+input[type="submit"]:active {
+    background-color: #219150;
+    border-bottom: 0px solid transparent;
+    transform: translateY(4px);
+    margin-top: 4px;
+    margin-bottom: -4px;
+}
+footer {
+    background-color: #1a252f;
+    color: #bdc3c7;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+    100% { transform: scale(1); }
+}
+@media (max-width: 900px) {
+    .galereya-n, .karta {
+        width: calc(50% - 20px);
+    }
+}
+@media (max-width: 600px) {
+    .galereya-n, .karta {
+        width: 100%;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    header h1 {
+        font-size: 24px;
+    }
+    form {
+        padding: 20px;
+    }
+}

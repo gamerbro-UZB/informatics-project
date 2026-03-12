@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aloqa | Kompyuter qismlari</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Kompyuter Qismlari Galereyasi</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Bosh sahifa</a></li>
+                <li><a href="fact.html">Qiziqarli faktlar</a></li>
+                <li><a href="components.html">Komponentlar ro'yxati</a></li>
+                <li><a href="gallery.html">Galereya</a></li>
+                <li><a href="faq.html">Savol-Javob</a></li>
+                <li><a href="#">Aloqa</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="container">
+        <h2>Biz bilan bog'laning (So'rovnoma)</h2> 
+        <form>
+            <fieldset>
+                <legend>Shaxsiy ma'lumotlar</legend>
+                <label for="ism">Ism va Familiyangiz:</label>
+                <input type="text" id="ism" name="ism" placeholder="Ism Familiya">
+                <label for="email">Email (elektron pochta):</label>
+                <input type="email" id="email" name="email" placeholder="qwerty@gmail.com">
+                <label for="tel">Telefon raqamingiz:</label>
+                <input type="tel" id="tel" name="tel" placeholder="+998 99 999 99 99">
+            </fieldset>
+            <fieldset>
+                <legend>Komponentlar va Fikr</legend>
+                <p><b>Qaysi komponentlar yoqdi?</b></p>
+                <div class="tanlash">
+                    <label><input type="checkbox" name="qism" value="CPU"> CPU</label>
+                    <label><input type="checkbox" name="qism" value="GPU"> GPU</label>
+                    <label><input type="checkbox" name="qism" value="PSU"> PSU</label>
+                    <label><input type="checkbox" name="qism" value="RAM"> RAM</label>
+                    <label><input type="checkbox" name="qism" value="SSD"> SSD</label>
+                    <label><input type="checkbox" name="qism" value="HDD"> HDD</label>
+                    <label><input type="checkbox" name="qism" value="Motherboard"> Ona plata</label>
+                    <label><input type="checkbox" name="qism" value="Cooling_fan"> Sovutgich</label>
+                    <label><input type="checkbox" name="qism" value="WiFi_card"> WiFi karta</label>
+                    <label><input type="checkbox" name="qism" value="Case"> Korpus</label>
+                </div>
+                <p><b>Sizning shaxsiy kompyuteringiz bormi?</b></p>
+                <div class="hy">
+                    <label><input type="radio" name="variant" value="Ha"> Ha</label>
+                    <label><input type="radio" name="variant" value="Yo'q"> Yo'q</label>
+                </div>
+                <label for="fikr"><b>Fikringiz:</b></label>
+                <textarea id="fikr" name="fikr" rows="4" placeholder="O'z fikringizni yozing..."></textarea>
+            </fieldset>
+            <input type="submit" value="Yuborish">
+        </form>
+    </section>
+    <footer>
+        <p>2026 Al-Xorazmiy maktabi</p>
+    </footer>
+</body>
+</html>
